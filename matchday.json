@@ -1,52 +1,26 @@
 [
   
 
+{
+    "id": "4282",
+    "link": "#",
+    "leftTeamName": "Malappuram FC",
+    "leftTeamLogo": "https://superleaguekerala.blr1.cdn.digitaloceanspaces.com/assets/clubImages/webp/Mallapuram_dark.webp",
+    "rightTeamName": "Forca Kochi",
+    "rightTeamLogo": "https://superleaguekerala.blr1.cdn.digitaloceanspaces.com/assets/clubImages/webp/Kochi.webp",
+    "timeText": "07:30 PM",
+    "dataStart": "2026-12-01T19:30:00.000+05:30",
+    "dataGameEnds": "2026-12-01T21:30:00.000+05:30",
+    "round": "Semi Final",
+    "league": "Super League Kerala"
+  }
+
+  
+
+
+
+
 
 
   
-{
-    "id": "4865223",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/goa-vs-kerala-blasters.html"
-  },
-
-{
-    "id": "4741988",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/everton-vs-liverpool.html"
-  },
-
-
-{
-    "id": "4865222",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/east-bengal-vs-mohun-bagan.html"
-  },
-
-
-{
-    "id": "4741982",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/sunderland-vs-tottenham.html"
-  },
-
-{
-    "id": "4741989",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/crystal-palace-vs-hull-city.html"
-  },
-
-{
-    "id": "4750779",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/deportivo-coruna-vs-fc-barcelona.html"
-  },
-
-
-{
-    "id": "4741992",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/arsenal-vs-manchester-city.html"
-  },
-
-
-
-
-  {
-    "id": "4632578",
-    "link": "https://b4xsports.jkssbcares.in/2026/11/vitoria-vs-santos.html"
-  }
 ]
